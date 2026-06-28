@@ -1,0 +1,393 @@
+/* ==========================================================================
+   1. CONFIGURAÇÕES GERAIS E RESET
+   ========================================================================== */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth; /* Faz o rolar da página ser suave ao clicar no menu */
+}
+
+body {
+    font-family: 'Open Sans', sans-serif;
+    background-color: #f9fbf9; /* Fundo do site bem claro, quase branco, levemente esverdeado */
+    color: #2c3e2e; /* Verde bem escuro para os textos gerais, melhorando a leitura */
+    line-height: 1.6;
+}
+
+h1, h2, h3, h4 {
+    font-family: 'Montserrat', sans-serif;
+    color: #1b381e; /* Verde Musgo Escuro para títulos principais */
+}
+
+hr {
+    border: 0;
+    height: 1px;
+    background: linear-gradient(to right, transparent, #8cb892, transparent);
+    margin: 40px 0;
+}
+
+/* ==========================================================================
+   2. CABEÇALHO E MENU DE NAVEGAÇÃO
+   ========================================================================== */
+header {
+    background-color: #1b381e; /* Verde Musgo Escuro */
+    padding: 20px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.logo h1 {
+    color: #ffffff;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.logo h1 span {
+    color: #a3e635; /* Verde Claro / Lima para destacar a sustentabilidade */
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+nav ul li a {
+    color: #e2ebd5; /* Verde bem clarinho para o texto do menu */
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 15px;
+    transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+    color: #a3e635; /* Muda para o verde claro ao passar o mouse */
+}
+
+/* ==========================================================================
+   3. SEÇÃO BANNER (HERO)
+   ========================================================================== */
+.hero-section {
+    /* Gradiente moderno simulando a força e tecnologia do campo */
+    background: linear-gradient(rgba(27, 56, 30, 0.85), rgba(44, 94, 51, 0.85)), 
+                url('https://images.unsplash.com/photo-1530595467537-0b5996c41f2d?q=80&w=1200') no-repeat center center/cover;
+    height: 70vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 0 20px;
+}
+
+.hero-content {
+    max-width: 800px;
+}
+
+.hero-content h2 {
+    color: #ffffff;
+    font-size: 42px;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+.hero-content p {
+    color: #f1f7ec;
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+/* Botão Principal */
+.btn-principal {
+    display: inline-block;
+    background-color: #a3e635; /* Verde Claro */
+    color: #1b381e; /* Letra escura para contraste */
+    padding: 12px 30px;
+    text-decoration: none;
+    font-weight: 700;
+    border-radius: 30px;
+    transition: transform 0.2s, background-color 0.3s;
+    box-shadow: 0 4px 15px rgba(163, 230, 53, 0.4);
+}
+
+.btn-principal:hover {
+    background-color: #86efac; /* Tom de verde ligeiramente diferente ao passar o mouse */
+    transform: translateY(-2px);
+}
+
+/* ==========================================================================
+   4. SEÇÕES DE CONTEÚDO (ESTRUTURA GERAL)
+   ========================================================================== */
+.conteudo-secao {
+    padding: 60px 8%;
+    text-align: center;
+}
+
+.conteudo-secao h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+    position: relative;
+    display: inline-block;
+}
+
+/* Linha decorativa embaixo dos títulos das seções */
+.conteudo-secao h2::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 4px;
+    background-color: #4a7c59; /* Verde meio escuro */
+    margin: 10px auto 0 auto;
+    border-radius: 2px;
+}
+
+.subtitulo {
+    font-size: 16px;
+    color: #556b58;
+    max-width: 600px;
+    margin: 0 auto 40px auto;
+}
+
+.bg-claro {
+    background-color: #eff5ef; /* Fundo alternado sutil para quebrar a monotonia */
+    border-radius: 12px;
+}
+
+/* ==========================================================================
+   5. ACABAMENTO EM CARDS (SEÇÃO PILARES)
+   ========================================================================== */
+.grid-cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.card {
+    background: #ffffff;
+    border-top: 5px solid #4a7c59; /* Detalhe em Verde meio escuro */
+    padding: 30px 25px;
+    border-radius: 8px;
+    flex: 1;
+    min-width: 250px;
+    max-width: 350px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.card h3 {
+    margin-bottom: 15px;
+    font-size: 20px;
+}
+
+/* ==========================================================================
+   6. SEÇÃO TECNOLOGIA (AGRO 5.0)
+   ========================================================================== */
+.bloco-conteudo {
+    text-align: left;
+    max-width: 900px;
+    margin: 0 auto;
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+}
+
+.bloco-conteudo h3 {
+    color: #4a7c59;
+    margin-bottom: 15px;
+}
+
+.bloco-conteudo p {
+    margin-bottom: 15px;
+}
+
+.bloco-conteudo ul {
+    margin-top: 20px;
+    list-style-type: none;
+}
+
+.bloco-conteudo ul li {
+    padding: 8px 0;
+    position: relative;
+    padding-left: 25px;
+}
+
+/* Ícone de check customizado nos tópicos */
+.bloco-conteudo ul li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: #a3e635;
+    font-weight: bold;
+}
+
+/* ==========================================================================
+   7. LISTA SUSTENTÁVEL (PASSO A PASSO)
+   ========================================================================== */
+.Lista-sustentavel {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.item-sustentavel {
+    background: #ffffff;
+    margin-bottom: 20px;
+    padding: 25px;
+    border-radius: 8px;
+    border-left: 5px solid #a3e635; /* Detalhe em Verde Claro */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.02);
+}
+
+.item-sustentavel h3 {
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+/* ==========================================================================
+   8. RODAPÉ E FORMULÁRIO (NEWSLETTER)
+   ========================================================================== */
+footer {
+    background-color: #1b381e; /* Verde Musgo Escuro */
+    color: #ffffff;
+    padding: 50px 8% 20px 8%;
+    margin-top: 60px;
+}
+
+.rodape-conteudo {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 40px;
+    border-bottom: 1px solid #2c4e31;
+    padding-bottom: 30px;
+}
+
+.info-projeto {
+    flex: 1;
+    min-width: 250px;
+}
+
+.info-projeto h3 {
+    color: #ffffff;
+    margin-bottom: 15px;
+}
+
+.info-projeto p {
+    color: #c2d1c4;
+    font-size: 14px;
+}
+
+.interacao-js {
+    flex: 1;
+    min-width: 280px;
+}
+
+.interacao-js h4 {
+    color: #ffffff;
+    margin-bottom: 10px;
+}
+
+.interacao-js p {
+    color: #c2d1c4;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+/* Formulário Alinhado */
+#form-newsletter {
+    display: flex;
+    gap: 10px;
+}
+
+#email-user {
+    flex: 1;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 4px;
+    outline: none;
+    font-size: 14px;
+}
+
+#form-newsletter button {
+    background-color: #a3e635; /* Verde Claro */
+    color: #1b381e;
+    border: none;
+    padding: 10px 20px;
+    font-weight: 700;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+#form-newsletter button:hover {
+    background-color: #86efac;
+}
+
+/* Classes utilitárias controladas por JavaScript */
+.escondido {
+    display: none;
+}
+
+.sucesso-alerta {
+    display: block;
+    margin-top: 15px;
+    color: #a3e635;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.direitos {
+    text-align: center;
+    padding-top: 20px;
+    font-size: 13px;
+    color: #8da691;
+}
+
+/* ==========================================================================
+   9. RESPONSIVIDADE (PARA CELULARES)
+   ========================================================================== */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+
+    nav ul {
+        gap: 15px;
+    }
+
+    .hero-content h2 {
+        font-size: 28px;
+    }
+
+    .hero-content p {
+        font-size: 15px;
+    }
+
+    .rodape-conteudo {
+        flex-direction: column;
+    }
+
+    #form-newsletter {
+        flex-direction: column;
+    }
+}
